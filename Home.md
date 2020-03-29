@@ -1,4 +1,4 @@
-<img width="100%" src="https://user-images.githubusercontent.com/4852791/77835467-fab0a800-715d-11ea-838a-32abc74109d7.png">
+<img width="100%" src="https://user-images.githubusercontent.com/4852791/77845003-da133d00-71b3-11ea-9817-3825ded908e8.png">
 
 ![GitHub Workflow Status](https://img.shields.io/github/workflow/status/Antosik/lol-guilds-client/CI)
 ![GitHub All Releases](https://img.shields.io/github/downloads/Antosik/lol-guilds-client/total)
@@ -6,7 +6,7 @@
 
 ## Как использовать
 
-1. Скачайте и установите последнюю версию приложения ([Windows](https://github.com/Antosik/lol-guilds-client/releases/download/v0.0.5/League-Guilds-Client-Setup-0.0.5.exe), [Linux](https://github.com/Antosik/lol-guilds-client/releases/download/v0.0.5/League-Guilds-Client-0.0.5.AppImage), [macOS](https://github.com/Antosik/lol-guilds-client/releases/download/v0.0.5/League-Guilds-Client-0.0.5.dmg))
+1. [Скачайте](https://github.com/Antosik/lol-guilds-client/releases/latest) и установите последнюю версию приложения
 2. Запустите клиент League of Legends
 3. Запустите клиент Гильдий
 4. :tada:
