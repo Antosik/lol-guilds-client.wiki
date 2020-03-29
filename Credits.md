@@ -1,5 +1,5 @@
 ## Гигантское спасибо
-- **JackMCDeath** и **Andrew** - за менторство и поддержку
+- **JackMCDeath** и **Rainfeather** - за менторство и поддержку
 - **NickWhite** - за идею с [логотипом](https://user-images.githubusercontent.com/4852791/77835467-fab0a800-715d-11ea-838a-32abc74109d7.png) и поддержку
 
 ## Большое спасибо
